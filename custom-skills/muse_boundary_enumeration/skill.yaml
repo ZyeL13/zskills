@@ -1,0 +1,5 @@
+name: "muse_boundary_enumeration"
+title: "Muse Sandbox-VM Boundary Enumeration (Read-Only)"
+description: "Read-only Muse sandbox-to-privileged-VM boundary enumeration on your own VM and account: inventory processes, namespaces, mounts, sockets, capabilities, and permissions to build an observed boundary map for hypothesis generation, without crossing, exploiting, or testing any bypass."
+category: "Work and knowledge"
+include_in_prompt: false

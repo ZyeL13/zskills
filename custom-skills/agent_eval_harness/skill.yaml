@@ -1,0 +1,5 @@
+name: "agent_eval_harness"
+title: "Agent Evaluation Harness"
+description: "Build a security evaluation for an agent with benign tasks, injections planted in tool results, and utility and attack success rate (ASR) scores, using a bundled standard-library runner and a policy hook. Use when asked what an agent's attack success rate is, to measure how well an agent resists prompt injection, to compare defences on the same tasks, or to gate CI on ASR. The bundled demo is scripted and its numbers are shape-only; real-model use needs an agent_fn adapter. Not for a manual code review without numbers, accuracy evals of a classifier or model, or a replacement for the full AgentDojo benchmark."
+category: "Work and knowledge"
+include_in_prompt: false

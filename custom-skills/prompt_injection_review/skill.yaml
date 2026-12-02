@@ -1,0 +1,5 @@
+name: "prompt_injection_review"
+title: "Prompt Injection Review"
+description: "Trace prompt injection flows in agent code from untrusted inputs to consequential tool calls: inventory tools and untrusted readers with tool_inventory.py, then judge each flow against provenance and approval rules and map failures to incident precedents."
+category: "Work and knowledge"
+include_in_prompt: false

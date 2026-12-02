@@ -1,0 +1,5 @@
+name: "agent_permissions_audit"
+title: "AI Agent Permissions Audit"
+description: "Audit what an AI agent is actually allowed to do versus what its task needs: excessive agency, missing approval gates on irreversible actions, credential blast radius, sandbox and egress boundaries, and resource or spend bounds. Use when granting an agent a tool or scope, reviewing an agent's permission posture, or deciding which actions need human approval."
+category: "Work and knowledge"
+include_in_prompt: false

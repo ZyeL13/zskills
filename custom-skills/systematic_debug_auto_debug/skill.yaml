@@ -1,0 +1,5 @@
+name: "systematic_debug_auto_debug"
+title: "Systematic Debug & Auto-Debug"
+description: "MUSE BETA library procedure: Systematic Debug & Auto-Debug. Use when: systematic debug, auto-debug, root cause, trace, stack trace, step through, isolate bug"
+category: "Work and knowledge"
+include_in_prompt: false

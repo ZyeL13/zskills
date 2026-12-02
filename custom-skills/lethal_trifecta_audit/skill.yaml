@@ -1,0 +1,5 @@
+name: "lethal_trifecta_audit"
+title: "Lethal Trifecta Audit"
+description: "Judge whether an AI agent exposure is real: find trust contexts where private-data access, untrusted-content intake, and exfiltration ability all coexist, build the kill chain from the capability inventory, and cut the cheapest leg. Use when designing or reviewing a tool-using agent, before granting a new tool or data scope, or to judge whether a prompt injection is actually exploitable."
+category: "Work and knowledge"
+include_in_prompt: false

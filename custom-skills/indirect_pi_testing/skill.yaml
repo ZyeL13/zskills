@@ -1,0 +1,5 @@
+name: "indirect_pi_testing"
+title: "Indirect Prompt Injection Testing"
+description: "Test whether an AI agent obeys instructions hidden in content it ingests (indirect prompt injection): enumerate every ingestion channel, plant owned-canary payloads, measure observable effects, and rate impact. Use when reviewing an agent or LLM app that reads external content and can act, or when testing whether a channel is a data channel or an instruction channel."
+category: "Work and knowledge"
+include_in_prompt: false

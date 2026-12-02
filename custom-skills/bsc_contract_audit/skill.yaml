@@ -1,0 +1,5 @@
+name: "bsc_contract_audit"
+title: "BSC Contract Audit"
+description: "Evidence-based due-diligence audit for BNB Smart Chain (chain 56) token contracts, NFT mints, and deposit-refund lock-to-allocate escrows: verification status, live privilege inventory (owner/pause/blacklist/hidden mint/upgrade/tax), sell/resell simulation, holder distribution, LP lock, site-claim vs code diff, and a 100-point avoid/review/pass score. Use when Olivia supplies a BSC contract address and asks to audit it, check if it is a scam/rug/honeypot, whether the LP is locked or owner renounced, or whether an NFT mint or lock allocation is legit."
+category: "Work and knowledge"
+include_in_prompt: false

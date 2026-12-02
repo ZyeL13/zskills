@@ -1,0 +1,5 @@
+name: "playwright_testing"
+title: "Playwright Testing"
+description: "Run headless browser, gameplay, UI interaction, screenshot, and regression tests with Playwright and pytest against local files or explicitly authorized targets when a deliverable needs verified browser behavior."
+category: "Work and knowledge"
+include_in_prompt: false

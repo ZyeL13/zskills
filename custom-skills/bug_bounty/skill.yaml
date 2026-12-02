@@ -1,0 +1,5 @@
+name: "bug_bounty"
+title: "Bug Bounty"
+description: "Run a scoped bug-bounty engagement end to end, from policy parsing and recon to a submission-grade report, when the user works on a bounty program or scoped test."
+category: "Work and knowledge"
+include_in_prompt: false

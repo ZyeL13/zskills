@@ -1,0 +1,5 @@
+name: "admin_only_missing_validation"
+title: "Admin-Only Missing Validation"
+description: "MUSE BETA library procedure: Admin-Only Missing Validation. Use when: auditing smart contracts for bugs where admin/governance functions accept parameters that should be validated but aren't. Common categories: `address(0)` fee recipient/treasury, zero amounts, out-of-bounds indices,..."
+category: "Work and knowledge"
+include_in_prompt: false

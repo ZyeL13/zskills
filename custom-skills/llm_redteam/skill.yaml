@@ -1,0 +1,5 @@
+name: "llm_redteam"
+title: "LLM Red Team"
+description: "Benchmark a model or system prompt refusal and injection behaviour with a payload ladder, when the user asks to red-team an LLM setup."
+category: "Work and knowledge"
+include_in_prompt: false

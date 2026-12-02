@@ -1,0 +1,5 @@
+name: "bugbounty_workflow_0xkonde"
+title: "Bug Bounty Workflow — 0xkonde"
+description: "Olivia's uploaded bug bounty hunting workflow (0xkonde): scoped recon, one-class-at-a-time hunting, chaining, a strict proof/validation gate, and HackerOne/Bugcrowd/Immunefi report format. Use when she runs or plans a bug bounty engagement. Binding amendment (Olivia, 2026-11-02): the recon, threat-modeling, and hypothesis stages follow gate_pipeline_end_to_end, and validation follows gate_rule_validasi_hipotesis; where this workflow's text overlaps those stages, the gate skills govern."
+category: "Work and knowledge"
+include_in_prompt: false

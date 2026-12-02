@@ -1,0 +1,5 @@
+name: "binance_agentic_wallet"
+title: "Binance Agentic Wallet"
+description: "Manage the user's Binance Agentic Wallet through the baw CLI, including sign in, balances, transfers, swaps, limit orders, predictions, DeFi and NFT contract calls, when the user asks for an Agentic Wallet operation."
+category: "Shopping"
+include_in_prompt: false

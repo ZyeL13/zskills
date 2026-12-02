@@ -1,0 +1,5 @@
+name: "bountyforge"
+title: "BountyForge Bug Bounty and Audit Method"
+description: "Run an authorized bug bounty hunt or smart contract audit from scope check through recon, vulnerability validation, fuzz planning, and a triage-ready report draft for web and API targets and for EVM and Solana contracts."
+category: "Work and knowledge"
+include_in_prompt: false

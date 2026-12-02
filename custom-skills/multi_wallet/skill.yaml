@@ -1,0 +1,5 @@
+name: "multi_wallet"
+title: "Multi Wallet"
+description: "Manage many wallets and addresses across chains, including derivation, gas, nonce and consolidation hygiene, when the user works with multiple wallets."
+category: "Work and knowledge"
+include_in_prompt: false

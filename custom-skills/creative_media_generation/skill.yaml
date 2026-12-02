@@ -1,0 +1,5 @@
+name: "creative_media_generation"
+title: "Creative & Media Generation"
+description: "MUSE BETA library procedure: Creative & Media Generation. Use when: comfyui, manim, excalidraw, ascii video, slide, design system, animasi, diagram"
+category: "Work and knowledge"
+include_in_prompt: false

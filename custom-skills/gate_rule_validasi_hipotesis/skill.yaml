@@ -1,0 +1,5 @@
+name: "gate_rule_validasi_hipotesis"
+title: "Gate Rule: Validasi Hipotesis"
+description: "Olivia's binding validation rule for security findings: verdicts are CONFIRMED / FALSIFIED / INCONCLUSIVE only; FALSIFIED must earn all 7 anti-premature-falsification gates (full ladder, multi-variation tests, steelman, observed mitigation evidence, Observed evidence tier, root-cause classification, independent re-check); doubt defaults to INCONCLUSIVE with a plain-language summary and concrete manual next steps. Mandatory for the validation stage of any bug bounty or security assessment."
+category: "Work and knowledge"
+include_in_prompt: false

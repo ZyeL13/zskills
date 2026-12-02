@@ -1,0 +1,5 @@
+name: "ai_agentic_mint_radar"
+title: "AI Agentic Mint Radar"
+description: "Olivia's uploaded radar: every 30 minutes scan X for new AI agentic / .ai agent projects with a free or paid mint on BNB Chain or another EVM chain, keep only projects passing five quality filters (verified project with own-domain site, 10+ unique mentions, mint terms, verified contract scan, 100-point RPC-based risk score), then alert with the fixed radar format. Read-only; never mints, approves, or signs."
+category: "Work and knowledge"
+include_in_prompt: false

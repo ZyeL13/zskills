@@ -1,0 +1,5 @@
+name: "gate_pipeline_end_to_end"
+title: "Gate Pipeline End-to-End (Recon → Validasi)"
+description: "Olivia's binding stage gates for security work: recon coverage gate with explicit RECON GAP tagging, threat-modeling gate (4 concrete elements per threat), hypothesis gate (falsifiable format, specificity/linkage/testability), then validation per gate_rule_validasi_hipotesis. Mandatory for the recon, threat-modeling, and hypothesis stages of any bug bounty or security assessment."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "security_research"
+title: "Security Research"
+description: "Run a security research or audit engagement from recon to report across web, API, mobile and Web3, when the user asks for a deep security hunt or audit."
+category: "Work and knowledge"
+include_in_prompt: false

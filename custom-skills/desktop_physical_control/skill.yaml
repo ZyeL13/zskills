@@ -1,0 +1,5 @@
+name: "desktop_physical_control"
+title: "Desktop & Physical Control"
+description: "MUSE BETA library procedure: Desktop & Physical Control. Use when: isaac sim, omniverse, robot, macos control, applescript, scene, usd"
+category: "Work and knowledge"
+include_in_prompt: false

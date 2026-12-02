@@ -1,0 +1,5 @@
+name: "osint"
+title: "OSINT"
+description: "Map a person, company or domain from public sources with provenance on every claim, when the user asks who is behind something or wants due-diligence footprinting."
+category: "Work and knowledge"
+include_in_prompt: false

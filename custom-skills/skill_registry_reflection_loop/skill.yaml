@@ -1,0 +1,5 @@
+name: "skill_registry_reflection_loop"
+title: "Skill Registry & Reflection Loop"
+description: "MUSE BETA library procedure: Skill Registry & Reflection Loop. Use when: skill-registry-reflection-loop"
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "batch_parallel_operations"
+title: "Batch / Parallel Operations"
+description: "MUSE BETA library procedure: Batch / Parallel Operations. Use when: batch, parallel, bulk, mass, queue, worker, concurrent, throughput"
+category: "Work and knowledge"
+include_in_prompt: false

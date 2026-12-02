@@ -1,0 +1,26 @@
+name: dialectica_batch_driver
+title: Dialectica Batch Question Driver
+description: Post a batch of Dialectica Questions resumably, with a balance check first, transport retries and a curl fallback, when a multi-question batch keeps failing mid-run.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - dialectica-10batch-retry-20261118
+  - 44ecc7a3
+  - 7512822a
+  - a3945eb5
+  - ~/workspace/custom-skills/dialectica/skill.yaml
+  - ~/workspace/custom-skills/dialectica/SKILL.md
+  - ~/workspace/custom-skills/dialectica/references/api.md
+  - ~/AGENTS.md
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next Dialectica batch runs inside 14 days, no driver run stops on a transport error without three retries per draft, no already-charged Question is re-posted, and each run records a Balance figure before posting.
+    window_days: 14
+  needs_review: false
+  rationale: In the 2026-11-17 to 2026-11-18 window the 10-question Dialectica batch reached only 2 of 10 posts, with Wittgenstein failing 6 times between 11:24 and 11:45 and again around 12:17 on IncompleteRead, 0 charged and 8 drafts intact, and the driver stopping when the balance check returned no figure. Runtime restarts also kill the driver mid-loop. The upstream dialectica skill (rev 41c68e73502e4218f23ffa2f35aae8e9b6109a3d2f456995ae01256c2788e1a2, learning null, not managed) teaches the ask flow but not batch driving, and no existing skill covers resumable batch posting, balance-first checks, transport retries or the curl fallback. The balance check now retries trued status and falls back to the curl scores read for data.coins, and a failed create is now checked by searching the draft text and listing recent Questions, so neither failure mode needs an id it does not have. The CrowLLM link was removed from Available connectors, leaving only the template closing bullets, so no reciprocal connector link is needed. This new managed skill codifies exactly those behaviours so the next retry resumes from the first pending draft instead of re-deriving the same fixes.
+  review_after: 2026-12-02T06:56:00.482421+00:00
+  reviewed_at: 2026-11-18T06:56:00.482421+00:00
+  run_id: sirun_4bb8e823399548f4acf67cb6b7fa3d00

@@ -1,0 +1,5 @@
+name: "evidence"
+title: "Evidence"
+description: "Package findings with the observed, inferred and recalled protocol and an evidence bundle, when the user needs a claim proved or a finding documented."
+category: "Work and knowledge"
+include_in_prompt: false

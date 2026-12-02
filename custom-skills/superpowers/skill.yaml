@@ -1,0 +1,5 @@
+name: "superpowers"
+title: "Superpowers Engineering Workflow"
+description: "Plan, build, debug, and review software with a disciplined workflow of brainstorming, written plans, test-first implementation, and verification before completion, for any multi-step coding task, feature, or bug fix."
+category: "Work and knowledge"
+include_in_prompt: false

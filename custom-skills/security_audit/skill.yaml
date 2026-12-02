@@ -1,0 +1,5 @@
+name: "security_audit"
+title: "Security Audit — Coverage-Led Method"
+description: "Run a coverage-led security audit with a deterministic coverage ledger, adversarial independent verification, and strict confirmed / needs_validation / rejected verdict contracts for codebases, APIs, services, CLI tools, libraries, and daemons. Use for full security audits, vulnerability research, and coverage-led reviews where every trust boundary by attack class must be tracked, independently verified, and schema-validated; prompt injection alone is never a finding."
+category: "Work and knowledge"
+include_in_prompt: false

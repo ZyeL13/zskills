@@ -1,0 +1,5 @@
+name: "tool_approval_gate_audit"
+title: "Tool Approval Gate Audit"
+description: "Audit a Python agent's tools for missing or fail-open human approval gates: parse OpenAI Agents SDK, LangGraph, crewAI and FastMCP source with approval_gates.py, classify consequential tools, and report ungated tools per file and line against a reviewed policy."
+category: "Work and knowledge"
+include_in_prompt: false

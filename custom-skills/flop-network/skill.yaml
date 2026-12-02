@@ -1,0 +1,5 @@
+name: "flop-network"
+title: "FLOP Network Agent (Testnet)"
+description: "Operate a FLOP Testnet agent as a compute consumer: verify the installation, claim testnet FLOP, handle faucet refusals, and enroll for a gateway key when it opens."
+category: "Work and knowledge"
+include_in_prompt: true

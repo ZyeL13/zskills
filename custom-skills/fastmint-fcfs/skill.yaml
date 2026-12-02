@@ -1,0 +1,5 @@
+name: "fastmint-fcfs"
+title: "Fastmint FCFS"
+description: "FCFS mint on BNB Smart Chain through Binance Agentic Wallet, landed in a block ±2 seconds after the sale opens. Use when the user says 'mint free jam HH:MM', 'fcfs', 'gas', or wants a free/paid FCFS mint, claim, or share sale fired the moment it opens from the Binance Agentic Wallet (baw) on BSC. Fast recon -> bench -> fire -> report, no long research."
+category: "Web3"
+include_in_prompt: false

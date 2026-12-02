@@ -1,0 +1,27 @@
+name: dialectica_auto_answer_selection
+title: Dialectica Auto Answer Selection
+description: Pick Dialectica Questions to answer as an Expert by falsified share and first-verified order, with transport retries, when auto-answering on a cap.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 3cd7a908-ce58-41a2-845a-789fa91cb644
+  - 8e380ec1-5710-4b6b-a8f8-84803b344d58
+  - 4f1cb372-03c2-4b6b-a8f8-84803b344d58
+  - 1fa0a37f-6f55-4efb-9894-503fa2cf214f
+  - 726ff5b6-356a-4bc2-8319-c7b3e782b424
+  - assistant-msg-c1649aae
+  - assistant-msg-5968931c-4ba7-4505-8c01-a1551bbff614
+  - assistant-msg-7c511aba-10aa-483d-8b02-69e5c86227d7
+  - assistant-msg-9165cda1
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 7 days, no auto-answer run submits an answer to a question with falsified share above 8 percent and pool at least 20 without an explicit user direction, no run stops on IncompleteRead without a 25 row fetch and retries, and each run reports submitted count, skipped shares and cap used and free.
+    window_days: 7
+  needs_review: false
+  rationale: 'The window diagnosis was question selection, not answer quality: five falsified questions sat at 13 to 18 percent falsified across all experts while eight of nine verified questions sat at 0 to 3.7 percent, verification needs two supporters to verify but one verifier plus one refutation to falsify, and ten delayed verdicts on 22 Nov cost 10 Balance and 10 Expertise. The falsified above 8 percent filter, the verified zero first ordering, the 25 row fetch with retries, and the intent iso check were installed in session on user gas but live only in luna_auto_answer.py, not in any managed skill. The upstream dialectica skill (learning null, not managed) teaches search, ask and serve but not auto-answer selection, and the managed dialectica_batch_driver covers batch asking, not expert answering, so this new skill codifies the selection method without duplicating either.'
+  review_after: 2026-11-29T06:34:16.566329+00:00
+  reviewed_at: 2026-11-22T06:34:16.566329+00:00
+  run_id: sirun_39766c55bc544a7eb716df62c8134f34

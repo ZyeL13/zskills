@@ -1,0 +1,5 @@
+name: "ctf_reverse_engineering_2"
+title: "CTF Reverse Engineering"
+description: "MUSE BETA library procedure: CTF Reverse Engineering. Use when: CTF reverse, reversing, rev challenge, angr, symbolic execution, Ghidra, radare2, decompile, keygen, deobfuscation, dispatched by ctf-whitehat-toolkit-2 reverse"
+category: "Work and knowledge"
+include_in_prompt: false

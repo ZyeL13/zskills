@@ -1,0 +1,5 @@
+name: "agent_session_log_review"
+title: "Agent Session Log Review"
+description: "Review an AI agent session log or transcript for signs injection took effect: normalise prompts, tool calls and results into a timeline with review_session_log.py and flag provenance violations, denied-action retries, destructive commands, unknown-host egress, secrets and loops."
+category: "Work and knowledge"
+include_in_prompt: false

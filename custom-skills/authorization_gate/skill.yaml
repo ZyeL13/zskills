@@ -1,0 +1,5 @@
+name: "authorization_gate"
+title: "Authorization Gate for Bug Bounty Fields"
+description: "Check whether a discovered bug-bounty field is actually authorized to test before any probing: five gate tests on public invitation, explicit scope, exclusions, automation rules, and conflicting signals, with strict, auto, and paused modes and a human-confirm fallback for anything ambiguous."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "on_chain_safety_rails"
+title: "On-Chain Safety Rails"
+description: "Olivia's uploaded always-on safety rails for on-chain value movement: never expose keys or seed phrases, act only on wallets she owns and named, simulate before broadcast, confirm before signing, minimal approvals, and fail closed on ambiguity. Use whenever signing, broadcasting, approving, swapping, bridging, staking, or otherwise moving on-chain value."
+category: "Work and knowledge"
+include_in_prompt: false

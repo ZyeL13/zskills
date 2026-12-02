@@ -1,0 +1,5 @@
+name: "ctf_forensics_stego"
+title: "CTF Forensics & Stego"
+description: "MUSE BETA library procedure: CTF Forensics & Stego. Use when: CTF forensics, stego, pcap, memory dump, volatility, binwalk, carving, exiftool, zsteg, steghide"
+category: "Work and knowledge"
+include_in_prompt: false

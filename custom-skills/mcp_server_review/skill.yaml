@@ -1,0 +1,5 @@
+name: "mcp_server_review"
+title: "MCP Server Review Checklist"
+description: "Review an MCP server from its code against a nine-area checklist covering transport and binding, authentication, input validation, tool descriptions, secrets, rate limits, logging, error handling, and supply chain, then report a verdict per area with severity and file:line evidence. Use when asked whether an MCP server is safe to install or run, before publishing a server, or before enabling a third-party one. Checklist and verdict format only; the method for auditing MCP tool integrations lives in the companion audit skill. Not for the configuration that launches a server or for the agent that calls it."
+category: "Work and knowledge"
+include_in_prompt: false

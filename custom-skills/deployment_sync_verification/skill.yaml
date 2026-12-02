@@ -1,0 +1,23 @@
+name: deployment_sync_verification
+title: Deployment Sync Verification
+description: Verify a local change actually reached the remote server and the rebuilt service before telling the user to pull or run it.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - de32373
+  - 021d60189ad1a7159f3374b3279c826c3d1c9634
+  - 8893a04
+  - da154813
+  - c66bf65d
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: No deployment task in the window reports the old behavior after a pull and rebuild, and each deployment records local head, remote head and rebuild proof before the user is told to run it.
+    window_days: 21
+  needs_review: false
+  rationale: The same drift recurred twice in the window. First, 14 local commits were never pushed, the remote stayed at de32373, a VPS merge merged nothing, and the user reported the pipeline still running at 575 to 685 seconds, until a snapshot push at 021d60189ad1a7159f3374b3279c826c3d1c9634. The VPS checkout was also blocked by uncommitted config.py changes and the old image still showed limit 100, 600 seconds and Groq 2 of 4, while after a rebuild Groq showed 4 of 4 and delays showed 5266 and 5393 seconds. Second, Editorial v2 commits 8893a04 and related work were again local only and not pushed. The existing infrastructure_deployment skill covers provisioning, Docker install, pm2, systemd and nginx, and was read, but it does not cover verifying remote containment, uncommitted server changes, rebuild proof or live behavior. The LLM triage and ticker fixes were closed in session by tested commits and need no new skill, the Threads lesson lives in a user persona file, and the HI-SCORE loop must stay an exception, so only this one deployment finding is proposed.
+  review_after: 2026-11-30T07:01:34.564384+00:00
+  reviewed_at: 2026-11-09T07:01:34.564384+00:00
+  run_id: sirun_3991d9325f924dbd82a85ed7925dfda2

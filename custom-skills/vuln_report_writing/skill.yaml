@@ -1,0 +1,5 @@
+name: "vuln_report_writing"
+title: "Vulnerability Report Writing"
+description: "Turn a confirmed finding into a clear, reproducible vulnerability report a maintainer or triager can act on without a back-and-forth, using the bundled finding schema. Use after a finding is confirmed and a writeup is needed: a bug-bounty submission, a security advisory, an internal ticket, or a disclosure email. Covers the schema-to-report mapping, reproduction discipline, honest severity justification, and Meta-program framing for Muse bounty reports. Never submit a report without explicit approval."
+category: "Work and knowledge"
+include_in_prompt: false

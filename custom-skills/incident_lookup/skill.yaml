@@ -1,0 +1,5 @@
+name: "incident_lookup"
+title: "Incident Lookup"
+description: "Look up coded AI-agent security incidents from 2023 to 2026 in the bundled offline ai-agent-incidents dataset with incidents.py: filter by vector, channel, authority and OWASP or ATLAS mapping, show one record, or rank precedents for a design. Offline by default; network refresh is explicit opt-in only."
+category: "Work and knowledge"
+include_in_prompt: false

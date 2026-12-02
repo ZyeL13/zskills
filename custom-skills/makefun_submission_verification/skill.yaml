@@ -1,0 +1,27 @@
+name: makefun_submission_verification
+title: Make.fun Submission Verification
+description: Verify a make.fun entry prompt file, submit flags, and rank report before submitting or reporting a rank, when a bounty entry is ready to submit or its grade needs checking.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 8f1d3025
+  - 565395d3
+  - e9d04d0d
+  - d7a9cd2b
+  - 5421c21c
+  - b75ee519
+  - d6e656e6
+  - bfb9f64e
+  - 6970063b
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 14 days, no make.fun submit is blocked by a prompt file, parent-session, or flag error, no rank is reported from a hand-parsed leaderboard, and each submit records prompt bytes, flags used, and rank-check output.
+    window_days: 14
+  needs_review: false
+  rationale: 'Three verified submit-time failures landed in one window and none is codified in any managed skill: Marisol v4 (8f1d3025) failed on a 48-byte prompt file versus the 110-byte verbatim prompt and on bare parent-session IDs, fixed in-session (565395d3) before submitting 01a205ee, then failed intake (e9d04d0d) at 0.54 percent authorship via the recording route; Token Radar v3 (d7a9cd2b) required muse.db usage rows for the model and a submit with only competition, source, commit, bundle, title, keypair and JSON flags; the meme pair (5421c21c) used prompt-queue-paired.txt, not the briefed file. The rank watch (b75ee519) reported another entrant rows by a 7-character prefix, corrected only by a user cron lock (d6e656e6, verified bfb9f64e). The existing makefun_bounty_engine is unmanaged (no skill_improvement in its skill.yaml) and its submission checklist has none of these items, so a narrow submit-time skill complements it without duplicating its build workflow. The skill deliberately qualifies the recording-route and unwritten-cap claims as unproven, following the 21 Nov correction that a 96.4 percent authored rebuild still failed intake and reproduced false also appears on finished entries. Dialectica is left alone because both managed Dialectica skills are inside their measurement windows (auto-answer selection to 2026-11-29, batch driver to 2026-12-02).'
+  review_after: 2026-12-07T06:41:48.000953+00:00
+  reviewed_at: 2026-11-23T06:41:48.000953+00:00
+  run_id: sirun_7b6a6ce0e07b42968a4d195e3a564a6a

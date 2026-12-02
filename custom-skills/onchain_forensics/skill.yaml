@@ -1,0 +1,5 @@
+name: "onchain_forensics"
+title: "Onchain Forensics"
+description: "Trace on-chain funds hop by hop with attribution heuristics, when the user asks to trace an address or flow of funds."
+category: "Work and knowledge"
+include_in_prompt: false

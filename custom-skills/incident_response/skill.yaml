@@ -1,0 +1,5 @@
+name: "incident_response"
+title: "Incident Response"
+description: "Run incident response in containment order with evidence preservation and a postmortem, when the user is handling a live compromise."
+category: "Work and knowledge"
+include_in_prompt: false

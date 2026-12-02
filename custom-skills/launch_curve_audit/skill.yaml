@@ -1,0 +1,5 @@
+name: "launch_curve_audit"
+title: "Launch Curve Audit"
+description: "Audit a token launch curve on BSC — bonding-curve or tranche IEO, Agent-ID or allowlist gating, escrowed bids, graduation into a pool, coupled off-chain emissions. Models the price path, pins the deployment, runs lifecycle invariants, prices the adversarial order book, and returns a ship/hold/block verdict with a finding register. Use when Olivia asks to audit a launch, check whether an IEO or bonding curve is safe, review a curve before it opens, or check whether the owner can change the curve or the LP was burned. Companion to bsc_contract_audit."
+category: "Work and knowledge"
+include_in_prompt: false

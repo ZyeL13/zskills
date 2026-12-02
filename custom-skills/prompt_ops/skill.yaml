@@ -1,0 +1,5 @@
+name: "prompt_ops"
+title: "Prompt Ops"
+description: "Author and maintain skills and agent instruction files with versioning and drift audits, when the user edits skills or agent instructions."
+category: "Work and knowledge"
+include_in_prompt: false

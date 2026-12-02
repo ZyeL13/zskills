@@ -1,0 +1,5 @@
+name: "mcp_tool_audit"
+title: "MCP Tool Integration Audit"
+description: "Audit the tool layer of an AI agent (MCP tool integrations): tool poisoning via instructions in tool descriptions, name shadowing and collisions, rug-pull definition changes after approval, credential and token passthrough, and tool-output injection. Use when adding or reviewing a tool, an MCP server, or a tool-marketplace entry, or when auditing an agent's tool manifest."
+category: "Work and knowledge"
+include_in_prompt: false

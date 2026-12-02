@@ -1,0 +1,5 @@
+name: "ctf"
+title: "CTF"
+description: "Solve CTF challenges across pwn, web, reversing, crypto, forensics and misc, when the user presents a challenge or asks to find the flag."
+category: "Work and knowledge"
+include_in_prompt: false

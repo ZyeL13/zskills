@@ -1,0 +1,5 @@
+name: "gamedev_browser"
+title: "Browser Game Development with Three.js"
+description: "Build, fix, and evaluate browser-based 3D games with Three.js (scene setup, materials and lighting, glTF models, NPC AI and pathfinding, physics and collision, procedural generation, level design, game UI, camera and input, saves, performance, and FPS gameplay) when the task is a browser or Three.js game such as an FPS, chess, strategy, or simulation game for a coding bounty."
+category: "Work and knowledge"
+include_in_prompt: false

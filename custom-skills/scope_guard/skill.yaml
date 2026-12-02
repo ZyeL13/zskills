@@ -1,0 +1,5 @@
+name: "scope_guard"
+title: "Scope Guard — Five Gates Before Every Action"
+description: "Re-check five per-action gates before any probe or aggressive step inside an engagement: authorization, exact in-scope asset, allowed technique, rate limits, and non-destructive proof; any failure means stop."
+category: "Work and knowledge"
+include_in_prompt: false

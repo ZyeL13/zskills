@@ -1,0 +1,5 @@
+name: "claude_red"
+title: "Claude Red Security Research"
+description: "Methodology for authorized-scope security research and bug bounty evaluation covering bug identification, vulnerability classes, API testing, OSINT, fuzzing, cryptographic weaknesses, AI system assessment, and finding reports, for use only on explicitly permitted targets, local labs, or CTFs."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "onchain_execution"
+title: "Onchain Execution"
+description: "Execute multi-chain on-chain operations such as swaps, bridges, NFT and DeFi actions with a governor and safety checks, when the user asks for an on-chain execution task."
+category: "Work and knowledge"
+include_in_prompt: false
